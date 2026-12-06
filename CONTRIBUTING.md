@@ -2,13 +2,16 @@
 
 ## Flujo del equipo
 
-1. Tener acceso al repositorio y clonar. Actualizar main: `git switch main` y `git pull origin main`.
-2. Crear una rama corta desde main: `git switch -c feature/clientes-lista` (alternativas: `fix/...`, `docs/...`).
+1. Tener acceso al repositorio y clonar. Actualizar la rama compartida: `git switch integracion` y `git pull origin integracion`.
+2. Crear una rama corta desde `integracion`: `git switch -c feature/clientes-lista` (alternativas: `fix/...`, `docs/...`).
 3. Trabajar en el módulo asignado y coordinar cambios compartidos antes de modificar `lib/app` o `lib/core`. No subir credenciales.
 4. Ejecutar `dart format .`, `flutter analyze` y `flutter test`. Añadir pruebas de comportamiento para lógica relevante y documentar pruebas manuales y permisos.
 5. Revisar `git status` y `git diff`, hacer commits descriptivos y subir: `git push -u origin feature/clientes-lista`.
-6. Abrir un pull request hacia `main` con la plantilla; solicitar revisión a otro integrante. Resolver comentarios y conflictos; fusionar solo con comprobaciones satisfactorias.
-7. Actualizar main antes de empezar otra tarea. No hacer push forzado a main; evitar cambios ajenos al módulo.
+6. Abrir un pull request hacia `integracion` con la plantilla; solicitar revisión a otro integrante. Resolver comentarios y conflictos; fusionar solo con comprobaciones satisfactorias.
+7. Para una entrega estable, abrir un PR de `integracion` hacia `main`, verificar que conserva el trabajo de ambas ramas y solicitar revisión. No saltar las protecciones.
+8. Mantener `integracion` actualizada con `main` mediante un PR cuando haya cambios en main que no estén en integración. Antes de resolver conflictos, comparar ambos lados y preservar las funcionalidades del equipo.
+
+Las ramas no evitan por sí solas las regresiones: cada PR debe revisarse y probarse, especialmente cuando modifica archivos compartidos o resuelve conflictos. Después de integrar en `integracion`, los integrantes actualizan su copia antes de comenzar otra tarea.
 
 ## Revisión de interfaz
 

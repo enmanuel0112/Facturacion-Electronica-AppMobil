@@ -13,6 +13,7 @@ Leer [CONTRIBUTING](../../../CONTRIBUTING.md), [reglas](../../../AGENTS.md) y [p
 - Preferir la rama existente si corresponde a la tarea. Si es de otro alcance, preparar una rama específica sin perder cambios; no moverlos ni crear worktrees innecesariamente.
 - Verificar integración de dependencias entre PR. No asumir que autenticación ya está en main por verla en una rama.
 - Hacer cambios enfocados y revisar diff y archivos nuevos. Conventional Commits con mensaje que describa el resultado.
+- Crear las ramas de trabajo desde `integracion` y dirigir sus PR a esa rama; los cambios validados pasan a `main` mediante un PR de `integracion`. Sincronizar ambas ramas por PR cuando diverjan.
 - Commit, push y merge requieren autorización cuando no formen parte explícita de la solicitud, según AGENTS.md. No pedirla otra vez si ya existe para esa acción y alcance.
 - No hacer push directo a main, force push, reescritura compartida ni eliminación de ramas ajenas.
 - Preparar PR con problema, comportamiento resultante, requisito, pruebas reales y límites. Usar la plantilla sin inventar evidencia ni marcar revisión ajena como realizada.

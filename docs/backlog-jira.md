@@ -1,6 +1,6 @@
 # FACe: backlog propuesto para Jira
 
-Borrador de planificación. Los responsables son propuestas que debe confirmar el equipo; no son asignaciones en Jira. Sin fechas ni sprints comprometidos. El PR de autenticación #1 está en borrador: no marcar ese trabajo como terminado hasta revisarlo, probarlo y fusionarlo. No modificar SCRUM-1 ni SCRUM-2 sin conocer su propósito.
+Borrador de planificación. Los responsables son propuestas que debe confirmar el equipo; no son asignaciones en Jira. Sin fechas ni sprints comprometidos. El PR de autenticación #1 ya fue integrado en `main` y la CI pasó; el código base está implementado, pero su integración con la API real aún debe verificarse con una cuenta del curso y la bitácora. No modificar SCRUM-1 ni SCRUM-2 sin conocer su propósito.
 
 Criterio general de terminado: revisión de PR y CI aprobada; funciona en Android; carga, vacío, validación, permisos y errores apropiados; llamadas verificadas en la bitácora cuando aplique; documentación y evidencia sin credenciales. Las pruebas de emisión son controladas en TesteCF.
 
@@ -14,7 +14,7 @@ Criterio general de terminado: revisión de PR y CI aprobada; funciona en Androi
 
 ## Cuenta y sesión — César (base existente en PR #1)
 
-6. Validar registro e inicio de sesión con API del curso. Aceptación: registro/login válidos y errores visibles, llamadas en bitácora; confirmar matrícula del capitán y formato.
+6. Validar registro e inicio de sesión con API del curso. Aceptación: registro/login válidos y errores visibles, llamadas en bitácora; usar la matrícula del capitán con el formato documentado en Swagger (confirmado para el desarrollo).
 7. Validar recuperación y cambio de clave temporal. Aceptación: se muestra la clave temporal y se exige cambio antes de continuar; cambio normal también funciona.
 8. Validar persistencia, 401 y cierre de sesión. Aceptación: token seguro; se restaura o se limpia correctamente; errores 429 no generan bucles.
 

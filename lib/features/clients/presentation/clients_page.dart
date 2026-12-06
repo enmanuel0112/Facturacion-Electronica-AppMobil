@@ -3,9 +3,10 @@ import 'package:flutter/material.dart';
 import '../../../core/network/api_exception.dart';
 import '../../../core/widgets/app_card.dart';
 import '../../../core/widgets/catalog_feedback.dart';
-import '../../../core/widgets/module_placeholder.dart';
 import '../../../core/widgets/pagination_bar.dart';
 import '../../auth/data/auth_controller.dart';
+import '../../community/presentation/community_home_page.dart';
+import '../../invoices/presentation/invoices_page.dart';
 import '../../products/presentation/products_page.dart';
 import '../data/clients_controller.dart';
 import '../data/clients_repository.dart';
@@ -300,9 +301,9 @@ class _ClientsPageState extends State<ClientsPage> {
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => switch (index) {
-          1 => const ModulePlaceholder(title: 'Mis facturas'),
+          1 => InvoicesPage(auth: widget.auth),
           3 => ProductsPage(auth: widget.auth),
-          _ => const ModulePlaceholder(title: 'Perfil y comunidad'),
+          _ => CommunityHomePage(auth: widget.auth),
         },
       ),
     );
