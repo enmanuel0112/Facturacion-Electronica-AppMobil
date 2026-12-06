@@ -5,6 +5,7 @@ import 'package:face_app/core/network/api_client.dart';
 import 'package:face_app/features/auth/data/auth_controller.dart';
 import 'package:face_app/features/clients/presentation/clients_page.dart';
 import 'package:face_app/features/community/presentation/community_home_page.dart';
+import 'package:face_app/features/invoices/presentation/emission_page.dart';
 import 'package:face_app/features/invoices/presentation/invoices_page.dart';
 import 'package:face_app/features/products/presentation/products_page.dart';
 import 'package:flutter/material.dart';
@@ -119,7 +120,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Emitir factura'));
     await tester.pumpAndSettle();
-    expect(find.text('Módulo pendiente de implementación.'), findsOneWidget);
+    expect(find.byType(EmissionPage), findsOneWidget);
     await tester.pumpWidget(const SizedBox.shrink());
     auth.dispose();
     dio.close();
