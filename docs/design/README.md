@@ -13,6 +13,7 @@ El enlace de Stitch conserva el prototipo editable. Las capturas dentro de este 
 
 ## Archivos principales
 
+- [Icono de FACe](icono/face-equipo.png): propuesta Android con cinco avatares genéricos y un comprobante. Se regenera con `python docs/design/icono/generar_icono.py` (requiere Pillow), que actualiza las cinco densidades Android. Los avatares no son retratos de los integrantes.
 - [Sistema de diseño](DESIGN_SYSTEM.md): paleta, tipografía, componentes, estados y reglas de uso.
 - [Índice de capturas](screenshots/README.md): lista de imágenes incluidas y su propósito.
 - Tema central de Flutter: [`lib/app/theme.dart`](../../lib/app/theme.dart).
