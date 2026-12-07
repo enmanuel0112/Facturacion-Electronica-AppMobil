@@ -4,4 +4,4 @@
 
 La carga usa `POST /facturas/{id}/adjuntos` con el campo de archivo `archivo` y los campos `categoria=foto` y `descripcion`. El tamaño se limita a 6 MB; la pantalla informa progreso, permite cancelar, y maneja permisos, errores y estados vacíos. Las URLs de adjuntos documentadas son públicas, por lo que las imágenes se recuperan sin enviar el token.
 
-Las pruebas simuladas están en `test/invoices_test.dart`. Esta implementación cubre el adjunto fotográfico de SCRUM-31, pero no completa el módulo general de Mis facturas: faltan detalle de factura, PDF, compartir y mapa. Pendiente para marcar el adjunto VERIFIED: verificar subida y recuperación con API real, bitácora y cámara/galería en Android.
+El PR #6 incorpora detalle, PDF, compartir y un mapa de las facturas de la página actual; no representa todas las páginas. Las pruebas automatizadas utilizan datos simulados. Queda pendiente validar estas funciones y los adjuntos con la API real, la bitácora y Android, incluida la apertura y el envío del PDF.

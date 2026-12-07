@@ -7,8 +7,8 @@ Revisión: 5 de diciembre de 2026. Rama de integración: `integracion`. Se resta
 | Skills del proyecto | IMPLEMENTED | 18 archivos SKILL.md en [.agents/skills](../../.agents/skills/README.md). El validador quick_validate.py pasó para los 18; se comprobaron 68 enlaces locales del catálogo, skills y este registro. El uso en tareas reales se comprobará progresivamente. |
 | Cuenta y sesión | IMPLEMENTED | Registro, acceso y gestión de sesión en `lib/features/auth/`; el diseño de acceso y registro se recuperó. Falta validación completa con API real, bitácora y dispositivo; consultar [autenticación](../autenticacion.md). |
 | Clientes y productos | IN_PROGRESS | Pantallas, repositorios y accesos desde Inicio implementados. Falta verificar CRUD, búsqueda y consulta RNC con la API real y completar la bitácora. |
-| Emisión | NOT_STARTED | Modelo y planificación disponibles; implementación pendiente. |
-| Mis facturas y dashboard | IN_PROGRESS | Listado y adjuntos fotográficos implementados; faltan detalle, PDF, compartir, mapa y dashboard completo. |
+| Emisión | IN_REVIEW | El PR #7 incorpora emisión e-CF 31/32, cálculo y ubicación. Validaciones automatizadas simuladas; pendientes comprobación en Android, API real y bitácora de los cambios de integración. |
+| Mis facturas y dashboard | IN_PROGRESS | El PR #6 está integrado; incluye detalle, PDF, compartir, mapa y dashboard. El mapa muestra solo la página actual. Pendientes validación de API, PDF, mapa y compartir en Android. |
 | Perfil y comunidad | IN_PROGRESS | Foto de perfil, adjuntos, noticias, videos y foro tienen implementación y pruebas simuladas. Revisar [perfil](../perfil.md), [facturas](../../lib/features/invoices/README.md) y [comunidad](../../lib/features/community/README.md). Falta validación con API real, bitácora y Android. La reproducción de video abre un cliente externo. |
 | Entrega académica | NOT_STARTED | Requisitos en [plan](../plan.md); aún falta preparar la entrega final. |
 

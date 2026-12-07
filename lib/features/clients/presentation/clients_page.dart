@@ -107,6 +107,7 @@ class _ClientsPageState extends State<ClientsPage> {
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
+
     return Scaffold(
       body: SafeArea(
         child: ListenableBuilder(
@@ -227,6 +228,7 @@ class _ClientsPageState extends State<ClientsPage> {
 
   Widget _contenido() {
     final c = _controller;
+
     if (c.cargando && c.items.isEmpty) {
       return const CatalogFeedback(
         icon: Icons.people_outline,
@@ -234,6 +236,7 @@ class _ClientsPageState extends State<ClientsPage> {
         isLoading: true,
       );
     }
+
     if (c.error != null) {
       return CatalogFeedback(
         icon: Icons.cloud_off_outlined,
@@ -244,8 +247,10 @@ class _ClientsPageState extends State<ClientsPage> {
         onAction: c.refrescar,
       );
     }
+
     if (c.items.isEmpty) {
       final buscando = c.query.isNotEmpty;
+
       return CatalogFeedback(
         icon: Icons.people_outline,
         title: buscando ? 'Sin resultados' : 'Aún no hay clientes',
@@ -261,6 +266,7 @@ class _ClientsPageState extends State<ClientsPage> {
             : () => _abrirFormulario(),
       );
     }
+
     return RefreshIndicator(
       onRefresh: c.refrescar,
       child: ListView.separated(
@@ -281,7 +287,9 @@ class _ClientsPageState extends State<ClientsPage> {
                   : null,
             );
           }
+
           final cliente = c.items[index];
+
           return _ClienteCard(
             cliente: cliente,
             onEdit: () => _abrirFormulario(cliente),
@@ -294,10 +302,12 @@ class _ClientsPageState extends State<ClientsPage> {
 
   void _navegar(int index) {
     if (index == 2) return;
+
     if (index == 0) {
       Navigator.of(context).pop();
       return;
     }
+
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => switch (index) {
